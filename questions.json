@@ -1,0 +1,20 @@
+[
+  {
+    "q": "Python'da ro'yxat oxiriga element qo'shish metodi qaysi?",
+    "options": ["add()", "append()", "push()", "insert_end()"],
+    "correct": 1,
+    "explanation": "append() metodi ro'yxat oxiriga bitta yangi element qo'shadi."
+  },
+  {
+    "q": "1 daqiqada necha soniya bor?",
+    "options": ["30", "45", "60", "90"],
+    "correct": 2,
+    "explanation": "1 daqiqa = 60 soniya."
+  },
+  {
+    "q": "HTTP '404' xatosi nimani bildiradi?",
+    "options": ["Server xatosi", "Ruxsat yo'q", "Sahifa topilmadi", "Muvaffaqiyatli"],
+    "correct": 2,
+    "explanation": "404 Not Found — so'ralgan sahifa yoki fayl topilmaganini anglatadi."
+  }
+]
